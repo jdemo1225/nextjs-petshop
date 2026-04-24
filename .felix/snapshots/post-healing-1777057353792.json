@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-04-24T19:02:33.792150207Z",
+  "phase": "post-healing",
+  "nodeVersion": "18",
+  "packageManager": "npm",
+  "eslint": {
+    "config": "",
+    "results": null,
+    "normalized": null,
+    "errorCount": 0,
+    "warnCount": 0
+  },
+  "dependencies": {
+    "directDeps": {
+      "autoprefixer": "^10.4.13",
+      "next": "14.2.35",
+      "postcss": "^8.4.19",
+      "react": "18.2.0",
+      "react-dom": "18.2.0",
+      "react-icons": "^4.7.1",
+      "swiper": "^8.4.5",
+      "tailwindcss": "^3.2.4"
+    },
+    "lockfileHash": "611f73c9ce855cc174bfdcf4f8be1e6f3c1a2aba63e68668de8eb0b81dc1cb4d"
+  },
+  "fileHashes": {
+    "components/Adoption.js": "16cd064f080fee18472d90fe74dc7eb2634ad354f9d4bb1a6e3ecdc6b8cbc662",
+    "components/Footer.js": "8d712172c18a5dc48c4ff9db17dd5c633fcc2680013c8ef715055a387f9ae684",
+    "components/Header.js": "f4f990bb20b3820a7d60e1683b38f559f5b482d322fe749cb76d3ec437c37653",
+    "components/Hero.js": "17776a9b1772b8ab190ee4cbf17abc8864b88e3b6b6289650a929cfb96de088b",
+    "components/Newsletter.js": "cb9a4be38fba9df784e883da032185d231f5bf41e78b7a8f222d0b65b6a9827b",
+    "components/Pets.js": "4033f06056cb9308fa9e2efa2ef3c909594f74c471e5e24c8abcea122e6da8b3",
+    "components/ServiceSlider.js": "ad6a5a6c6b09a20c09a2335087abfdd344e0bc7c03b9c15994b24267331c01c9",
+    "components/Services.js": "6120b8f41615944f8d80dfd6f30218b604c10a8613145ae91300fe97bb13102f",
+    "next.config.js": "660f78af355945be56f482c9b697e4892d2ee7da261c8743e75a1c95d3c72c73",
+    "pages/_app.js": "eb4462b049a003d7dfa8c79a480fc5eb4b8e0d88a41cb27e58f75ab9f765ec9b",
+    "pages/_document.js": "1af86c22e9b975925b4f0facb373b5fadcb0113b14fc9a98b0ec31c71c926b0d",
+    "pages/api/hello.js": "495a5f0cbf0483dcf58a61cbf760a97bc977647a73c614f1cf23c1d23344cce0",
+    "pages/index.js": "7cc2d9eb452ac8b4566f61a9dec59da5983e83ea0a0402f8d2b8030716355bfa",
+    "postcss.config.js": "251ecddd4672c9cf467547e3dc535de00ad2129df26e7e7ae728fa4e5ac45fc5",
+    "tailwind.config.js": "37c7fda7699c65e7472c25bef827ec0386e16a366ff041845706569f38e0d3c0"
+  }
+}
