@@ -19,5 +19,14 @@
     "react-icons": "^4.7.1",
     "swiper": "^8.4.5",
     "tailwindcss": "^3.2.4"
+  },
+  "overrides": {
+    "tailwindcss": {
+      "sucrase": {
+        "glob": {
+          "minimatch": "3.1.5"
+        }
+      }
+    }
   }
 }
